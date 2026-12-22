@@ -1,0 +1,21 @@
+# BitCofre LABS — dependências FIXADAS da versão Windows.
+# Usadas pelo INSTALAR-WINDOWS.bat / build-windows.bat dentro do
+# ambiente isolado de construção, para gerar o BitCofreLABS.exe
+# (arquivo único). O .exe pronto não precisa de Python nem de
+# internet para abrir.
+#
+# Criptografia nas MESMAS versões fixadas do requirements.txt da
+# raiz (conferido por teste: tests/test_windows.py). PySide6
+# fixado na versão testada no Linux em 2026-12-21. Atualizar
+# qualquer versão é decisão consciente, com testes de novo.
+PySide6-Essentials==6.12.1
+shiboken6==6.12.1
+argon2-cffi==25.1.0
+cryptography==51.0.1
+# Dependências indiretas da criptografia (vêm junto; fixadas):
+argon2-cffi-bindings==26.2.0
+cffi==2.1.1
+pycparser==3.12
+# Só para construir o .exe (não vai dentro dele como biblioteca
+# do programa; é a ferramenta que empacota):
+pyinstaller==6.11.1

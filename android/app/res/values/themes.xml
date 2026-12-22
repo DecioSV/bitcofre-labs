@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/grafite</item>
+        <item name="android:colorAccent">@color/verde_bit</item>
+        <item name="android:statusBarColor">@color/grafite</item>
+        <item name="android:navigationBarColor">@color/grafite</item>
+        <item name="android:textColorPrimary">@color/off_white</item>
+        <item name="android:textColorSecondary">#B9C0CC</item>
+        <item name="android:dialogTheme">@style/AppDialog</item>
+        <item name="android:alertDialogTheme">@style/AppDialog</item>
+    </style>
+    <style name="AppDialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">#262E3D</item>
+        <item name="android:colorAccent">@color/verde_bit</item>
+        <item name="android:textColorPrimary">@color/off_white</item>
+        <item name="android:textColorSecondary">#B9C0CC</item>
+    </style>
+</resources>

@@ -1,0 +1,34 @@
+# BitCofre LABS — dependências da versão gráfica e do cofre
+# Requer Python 3.11 ou mais novo.
+#
+# NADA é instalado automaticamente sem confirmação: ao abrir, o
+# programa verifica estas dependências, explica o que falta, mostra
+# o comando exato e só instala com o sim do Patrão (nunca pip com
+# sudo; no Python do Debian, o caminho é o pacote apt).
+#
+# Instalação manual recomendada, num ambiente virtual (venv) dentro
+# da pasta do projeto — sem sudo, sem tocar no Python do sistema:
+#   python3 -m venv .venv
+#   .venv/bin/pip install -r requirements.txt
+#   .venv/bin/python main.py
+#
+# Alternativa no Debian 13 (pacotes do sistema, com o sudo do Patrão):
+#   sudo apt install python3-pyside6.qtwidgets python3-argon2 python3-cryptography
+#
+# Criptografia com versões FIXADAS (pin exato): são as instaladas e
+# testadas no venv do projeto em 2026-12-19, baixadas só do PyPI
+# oficial. As três últimas são dependências indiretas, fixadas para
+# reproduzir o mesmo conjunto. Atualizar versão é decisão
+# consciente, com testes de novo. Pelo apt do Debian, a versão do
+# sistema das bibliotecas de criptografia também serve.
+#
+# Sem as bibliotecas de criptografia o programa NÃO cria nem abre
+# cofre — ele nunca usa criptografia caseira como substituto. Sem o
+# PySide6, a versão de terminal continua: python3 main.py --cli
+PySide6-Essentials>=6.5
+argon2-cffi==25.1.0
+cryptography==51.0.1
+# Dependências indiretas da criptografia (vêm junto; fixadas):
+argon2-cffi-bindings==26.2.0
+cffi==2.1.1
+pycparser==3.12

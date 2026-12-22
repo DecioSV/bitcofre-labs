@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  BitCofre LABS (Android). Sem nenhuma permissão: o cofre fica no
+  armazenamento privado do app; backup/restauração usam o seletor de
+  arquivos e o compartilhamento do próprio Android (Google Drive só
+  entra se o usuário escolher). Sem internet, sem telemetria, sem
+  login automático. allowBackup=false: o cofre não vai para o backup
+  automático do Android/Google — backup é só o arquivo cifrado que o
+  usuário exporta.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="br.seubit.bitcofre"
+    android:versionCode="20261225"
+    android:versionName="2026-12-22a">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/AppTheme"
+        android:allowBackup="false"
+        android:largeHeap="true"
+        android:supportsRtl="true">
+        <!-- largeHeap: o Argon2id de produção usa 64 MiB de memória. -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name=".BackupProvider"
+            android:authorities="br.seubit.bitcofre.backup"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

@@ -1,0 +1,29 @@
+{
+  "formato": "bitcofre-labs-backup",
+  "versao": 1,
+  "criado_em": "2026-12-21T15:00:00-03:00",
+  "cofre": {
+    "formato": "bitcofre-labs",
+    "versao": 1,
+    "criado_em": "2026-12-21T15:00:00-03:00",
+    "perguntas": [
+      "[TESTE] Qual é a cor fictícia do café de mentira?",
+      "[TESTE] Qual é o nome do robô imaginário de teste?",
+      "[TESTE] Qual é a palavra mágica descartável de teste?"
+    ],
+    "kdf": {
+      "nome": "argon2id",
+      "salt_b64": "AAECAwQFBgcICQoLDA0ODw==",
+      "time_cost": 3,
+      "memory_cost_kib": 65536,
+      "parallelism": 2,
+      "hash_len": 32,
+      "version": 19
+    },
+    "cifra": {
+      "nome": "AES-256-GCM",
+      "nonce_b64": "AAECAwQFBgcICQoL"
+    },
+    "ciphertext_b64": "fkc01jVs0MNc6UMVgX4VLTBfpSxoJGk6Aj8hZkG7gGunI8Ag3QCzAVLEO0wa1RAbgPSPHZo7WLMtEUAQzL9vZQ87yNlB+eEkynpk2AF/A2YkPXfwloZab6P+eVQiRcvbdjUwhSxnq3Yotib+87GnGlL9i00ROUkrR6NLfeEA9ro4bTW9oqZ6kRHBx+yR3oDfVLEHOjfYZiqYV86vg1gMKVYlNtsAInikWAoptCfji+OgwW2AyOUhvYqh0F6pSV3CxmU8p83oAPLknddapdMXwnDUA5lyaRggSNc+Zk+ogjjd9CuWaXpPbOhreNONTT8WQFuNxFZEaP96aSyU+buvV69aj+/eLVOJJYZ3dRV6qkunHeZ3S+yxlWy8aefzcyfhna7NkUbt+/uchFWFDJ3RB2WM7wWxTJw="
+  }
+}

@@ -1,0 +1,89 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = { };
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		03BE9A1CFC9C0FBF2587FC39 /* BitCofreApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B69226AEBCF45B6C1489D8 /* BitCofreApp.swift */; };
+		CA6F82BA76EBCDB09AC73A5E /* VaultCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 085144CF1E04B4BFB513FCF9 /* VaultCrypto.swift */; };
+		104BC12D9A04C67EE204A1E9 /* VaultModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 427C5504793710E38D5B2FF4 /* VaultModels.swift */; };
+		9155B7659F4291B4AB6AEBF1 /* VaultStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06C54590CF75012027CAD076 /* VaultStore.swift */; };
+		EA0E12F6161C55605267BC8E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5D4344DFC6BAB638A1757FC /* Theme.swift */; };
+		BE856D05A1DDF0341FB879DC /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA2FA02DD462E17D0CF29B2F /* RootView.swift */; };
+		231B0DAEF224D64DC3DCFA00 /* EntryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2138396A470FCF979798AFFD /* EntryViews.swift */; };
+		2F40A1379287CABB702EE09B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0C81DBEDA6067D2C9EDACC38 /* Assets.xcassets */; };
+		CD2B0F59CD9B21C47C25103B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6C9C5C946DA8A4169835753A /* PrivacyInfo.xcprivacy */; };
+		BAB8CECE4231A5E8E94957AA /* VaultCryptoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4594B3B6500A3BAFD6CB82CE /* VaultCryptoTests.swift */; };
+		7C9E0CD54DEE63416EB75477 /* backup-ficticio.json in Resources */ = {isa = PBXBuildFile; fileRef = 79634AF292D9D48F1A3BB20C /* backup-ficticio.json */; };
+		77FEAF5FD82878A9A383411D /* SwiftArgon2 in Frameworks */ = {isa = PBXBuildFile; productRef = F77EE9452E8F6674930CC75E /* SwiftArgon2 */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		B2B69226AEBCF45B6C1489D8 /* BitCofreApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BitCofreApp.swift; sourceTree = "<group>"; };
+		085144CF1E04B4BFB513FCF9 /* VaultCrypto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crypto/VaultCrypto.swift; sourceTree = "<group>"; };
+		427C5504793710E38D5B2FF4 /* VaultModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/VaultModels.swift; sourceTree = "<group>"; };
+		06C54590CF75012027CAD076 /* VaultStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/VaultStore.swift; sourceTree = "<group>"; };
+		B5D4344DFC6BAB638A1757FC /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/Theme.swift; sourceTree = "<group>"; };
+		FA2FA02DD462E17D0CF29B2F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/RootView.swift; sourceTree = "<group>"; };
+		2138396A470FCF979798AFFD /* EntryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/EntryViews.swift; sourceTree = "<group>"; };
+		0C81DBEDA6067D2C9EDACC38 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6C9C5C946DA8A4169835753A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		75FB460BBC7DB914C61ECE28 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4594B3B6500A3BAFD6CB82CE /* VaultCryptoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultCryptoTests.swift; sourceTree = "<group>"; };
+		79634AF292D9D48F1A3BB20C /* backup-ficticio.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Fixtures/backup-ficticio.json; sourceTree = "<group>"; };
+		39336BD3A0262B77EFBBEFA1 /* BitCofreLABS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BitCofreLABS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9D22AD988431229927A9911 /* BitCofreLABSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BitCofreLABSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		91C73240995D03C9FE9DCEC1 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (77FEAF5FD82878A9A383411D /* SwiftArgon2 in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+		F254C1196975440FD4DCE9FD /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		F7658971D4827DC2F46D31F1 /* BitCofreLABS */ = {isa = PBXGroup; children = (B2B69226AEBCF45B6C1489D8 /* BitCofreApp.swift */, 085144CF1E04B4BFB513FCF9 /* VaultCrypto.swift */, 427C5504793710E38D5B2FF4 /* VaultModels.swift */, 06C54590CF75012027CAD076 /* VaultStore.swift */, B5D4344DFC6BAB638A1757FC /* Theme.swift */, FA2FA02DD462E17D0CF29B2F /* RootView.swift */, 2138396A470FCF979798AFFD /* EntryViews.swift */, 0C81DBEDA6067D2C9EDACC38 /* Assets.xcassets */, 6C9C5C946DA8A4169835753A /* PrivacyInfo.xcprivacy */, 75FB460BBC7DB914C61ECE28 /* Info.plist */, ); path = BitCofreLABS; sourceTree = "<group>"; };
+		1A2B4C828F1D0A2943527E09 /* BitCofreLABSTests */ = {isa = PBXGroup; children = (4594B3B6500A3BAFD6CB82CE /* VaultCryptoTests.swift */, 79634AF292D9D48F1A3BB20C /* backup-ficticio.json */, ); path = BitCofreLABSTests; sourceTree = "<group>"; };
+		DC9A3D7B44FDA1296F036EB8 /* Products */ = {isa = PBXGroup; children = (39336BD3A0262B77EFBBEFA1 /* BitCofreLABS.app */, F9D22AD988431229927A9911 /* BitCofreLABSTests.xctest */, ); name = Products; sourceTree = "<group>"; };
+		7174CA134E46658D8B19601F = {isa = PBXGroup; children = (F7658971D4827DC2F46D31F1 /* BitCofreLABS */, 1A2B4C828F1D0A2943527E09 /* BitCofreLABSTests */, DC9A3D7B44FDA1296F036EB8 /* Products */, ); sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		AF2E1FF4E58CD4DB1B47B0D0 /* BitCofreLABS */ = {isa = PBXNativeTarget; buildConfigurationList = 92089F9B5C4FE2D41473AF7B /* Build configuration list for PBXNativeTarget "BitCofreLABS" */; buildPhases = (9C0CDACBCB11B5A73C0A33C6 /* Sources */, 91C73240995D03C9FE9DCEC1 /* Frameworks */, 559034208AE29C96C45305E8 /* Resources */, ); buildRules = (); dependencies = (); name = BitCofreLABS; packageProductDependencies = (F77EE9452E8F6674930CC75E /* SwiftArgon2 */, ); productName = BitCofreLABS; productReference = 39336BD3A0262B77EFBBEFA1 /* BitCofreLABS.app */; productType = "com.apple.product-type.application"; };
+		72E7D61E94B5A078FCAC83AF /* BitCofreLABSTests */ = {isa = PBXNativeTarget; buildConfigurationList = 7AEE16B50E41915B1F5BE7D9 /* Build configuration list for PBXNativeTarget "BitCofreLABSTests" */; buildPhases = (CC687EAC0A40BA68600C6802 /* Sources */, F254C1196975440FD4DCE9FD /* Frameworks */, 95F0F767D339E8EE4D3F295A /* Resources */, ); buildRules = (); dependencies = (07D36F87AAFE7A4E53F0211C /* PBXTargetDependency */, ); name = BitCofreLABSTests; packageProductDependencies = (); productName = BitCofreLABSTests; productReference = F9D22AD988431229927A9911 /* BitCofreLABSTests.xctest */; productType = "com.apple.product-type.bundle.unit-test"; };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = {AF2E1FF4E58CD4DB1B47B0D0 = {CreatedOnToolsVersion = 16.0; }; 72E7D61E94B5A078FCAC83AF = {CreatedOnToolsVersion = 16.0; TestTargetID = AF2E1FF4E58CD4DB1B47B0D0; }; }; }; buildConfigurationList = 4465C0EB90661DA0C0399108 /* Build configuration list for PBXProject "BitCofreLABS" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = "pt-BR"; hasScannedForEncodings = 0; knownRegions = (en, "pt-BR", Base, ); mainGroup = 7174CA134E46658D8B19601F; packageReferences = (00399ED3B3FA2FCA129B1CCE /* XCRemoteSwiftPackageReference "argon2-swift" */, ); productRefGroup = DC9A3D7B44FDA1296F036EB8 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (AF2E1FF4E58CD4DB1B47B0D0 /* BitCofreLABS */, 72E7D61E94B5A078FCAC83AF /* BitCofreLABSTests */, ); };
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		559034208AE29C96C45305E8 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (2F40A1379287CABB702EE09B /* Assets.xcassets in Resources */, CD2B0F59CD9B21C47C25103B /* PrivacyInfo.xcprivacy in Resources */, ); runOnlyForDeploymentPostprocessing = 0; };
+		95F0F767D339E8EE4D3F295A /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (7C9E0CD54DEE63416EB75477 /* backup-ficticio.json in Resources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		9C0CDACBCB11B5A73C0A33C6 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (03BE9A1CFC9C0FBF2587FC39 /* BitCofreApp.swift in Sources */, CA6F82BA76EBCDB09AC73A5E /* VaultCrypto.swift in Sources */, 104BC12D9A04C67EE204A1E9 /* VaultModels.swift in Sources */, 9155B7659F4291B4AB6AEBF1 /* VaultStore.swift in Sources */, EA0E12F6161C55605267BC8E /* Theme.swift in Sources */, BE856D05A1DDF0341FB879DC /* RootView.swift in Sources */, 231B0DAEF224D64DC3DCFA00 /* EntryViews.swift in Sources */, ); runOnlyForDeploymentPostprocessing = 0; };
+		CC687EAC0A40BA68600C6802 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (BAB8CECE4231A5E8E94957AA /* VaultCryptoTests.swift in Sources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin PBXTargetDependency section */
+		07D36F87AAFE7A4E53F0211C /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = AF2E1FF4E58CD4DB1B47B0D0 /* BitCofreLABS */; targetProxy = 3C816FD46B3B7694BEAC58D2 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+/* Begin PBXContainerItemProxy section */
+		3C816FD46B3B7694BEAC58D2 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */; proxyType = 1; remoteGlobalIDString = AF2E1FF4E58CD4DB1B47B0D0; remoteInfo = BitCofreLABS; };
+/* End PBXContainerItemProxy section */
+/* Begin XCBuildConfiguration section */
+		B80347B1CFE2C56F87495EEE /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Debug; };
+		AE9E284E1AE79A535C2181AE /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 20261221.5; DEVELOPMENT_TEAM = ""; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = BitCofreLABS/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = br.seubit.bitcofre; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; }; name = Debug; };
+		F27DE3EDDD0CFC5A0BFA0EBD /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = br.seubit.bitcofre.tests; PRODUCT_NAME = "$(TARGET_NAME)"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BitCofreLABS.app/BitCofreLABS"; }; name = Debug; };
+		6E248EE458EFC273471F95F0 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+		AA7171810A2C77CF09FCC3AD /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 20261221.5; DEVELOPMENT_TEAM = ""; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = BitCofreLABS/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = br.seubit.bitcofre; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; }; name = Release; };
+		701AD45209D09DFD167F9057 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = br.seubit.bitcofre.tests; PRODUCT_NAME = "$(TARGET_NAME)"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BitCofreLABS.app/BitCofreLABS"; }; name = Release; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		4465C0EB90661DA0C0399108 /* Build configuration list for PBXProject "BitCofreLABS" */ = {isa = XCConfigurationList; buildConfigurations = (B80347B1CFE2C56F87495EEE /* Debug */, 6E248EE458EFC273471F95F0 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		92089F9B5C4FE2D41473AF7B /* Build configuration list for PBXNativeTarget "BitCofreLABS" */ = {isa = XCConfigurationList; buildConfigurations = (AE9E284E1AE79A535C2181AE /* Debug */, AA7171810A2C77CF09FCC3AD /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		7AEE16B50E41915B1F5BE7D9 /* Build configuration list for PBXNativeTarget "BitCofreLABSTests" */ = {isa = XCConfigurationList; buildConfigurations = (F27DE3EDDD0CFC5A0BFA0EBD /* Debug */, 701AD45209D09DFD167F9057 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+/* Begin XCRemoteSwiftPackageReference section */
+		00399ED3B3FA2FCA129B1CCE /* XCRemoteSwiftPackageReference "argon2-swift" */ = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/mimiclone/argon2-swift.git"; requirement = {kind = exactVersion; version = 1.0.4; }; };
+/* End XCRemoteSwiftPackageReference section */
+/* Begin XCSwiftPackageProductDependency section */
+		F77EE9452E8F6674930CC75E /* SwiftArgon2 */ = {isa = XCSwiftPackageProductDependency; package = 00399ED3B3FA2FCA129B1CCE /* XCRemoteSwiftPackageReference "argon2-swift" */; productName = SwiftArgon2; };
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta Seu Bit -->
+<resources>
+    <color name="grafite">#1E2430</color>
+    <color name="verde_bit">#2ECC71</color>
+    <color name="ambar_cafe">#F2B705</color>
+    <color name="off_white">#F7F3E9</color>
+</resources>
